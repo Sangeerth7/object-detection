@@ -1,0 +1,4 @@
+train: /content/drive/MyDrive/Trained/Data/train
+val: /content/drive/MyDrive/Trained/Data/valid
+nc: 1
+names: ['orange']
